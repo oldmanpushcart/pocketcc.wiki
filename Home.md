@@ -6,7 +6,7 @@
 - **代码永远公开可查** —— 任何人可以核对
 - **永不收费** —— 不设会员，不出售授权
 
-当前发布：快照版 **1.0.1** · [下载](https://github.com/oldmanpushcart/pocketcc/releases)
+当前发布：快照版 **1.0.1**。安装包不放在 wiki 里，统一发布在 [Releases 页面](https://github.com/oldmanpushcart/pocketcc/releases)，请前往该页查看版本并下载。
 
 ## 它能帮你做什么
 
